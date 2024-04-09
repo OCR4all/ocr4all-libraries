@@ -30,36 +30,45 @@ public class ProcessRequest implements Serializable {
 	 * The job key.
 	 */
 	@NotBlank
-	private final String key;
+	private String key;
 
 	/**
 	 * The OCR-D processor.
 	 */
 	@NotBlank
-	private final String processor;
+	private String processor;
 
 	/**
 	 * The working directory of the job. It is relative to the project folder.
 	 */
 	@NotBlank
-	private final String folder;
+	private String folder;
 
 	/**
 	 * The input folder.
 	 */
 	@NotBlank
-	private final String input;
+	private String input;
 
 	/**
 	 * The output folder.
 	 */
 	@NotBlank
-	private final String output;
+	private String output;
 
 	/**
 	 * The OCR-D processor arguments.
 	 */
-	private final List<String> arguments = new ArrayList<>();
+	private List<String> arguments = new ArrayList<>();
+
+	/**
+	 * Default constructor for a process request for the api.
+	 * 
+	 * @since 17
+	 */
+	public ProcessRequest() {
+		super();
+	}
 
 	/**
 	 * Creates a process request for the api.
@@ -79,7 +88,7 @@ public class ProcessRequest implements Serializable {
 
 		this.key = key.trim();
 		this.processor = processor.trim();
-		
+
 		this.folder = folder.trim();
 		this.input = input.trim();
 		this.output = output.trim();
@@ -101,6 +110,16 @@ public class ProcessRequest implements Serializable {
 	}
 
 	/**
+	 * Set the job key.
+	 *
+	 * @param key The job key to set.
+	 * @since 17
+	 */
+	public void setKey(String key) {
+		this.key = key;
+	}
+
+	/**
 	 * Returns the OCR-D processor.
 	 *
 	 * @return The OCR-D processor.
@@ -108,6 +127,16 @@ public class ProcessRequest implements Serializable {
 	 */
 	public String getProcessor() {
 		return processor;
+	}
+
+	/**
+	 * Set the OCR-D processor.
+	 *
+	 * @param processor The OCR-D processor to set.
+	 * @since 17
+	 */
+	public void setProcessor(String processor) {
+		this.processor = processor;
 	}
 
 	/**
@@ -122,6 +151,16 @@ public class ProcessRequest implements Serializable {
 	}
 
 	/**
+	 * Set the working directory of the job. It is relative to the project folder.
+	 *
+	 * @param folder The folder to set.
+	 * @since 17
+	 */
+	public void setFolder(String folder) {
+		this.folder = folder;
+	}
+
+	/**
 	 * Returns the input folder.
 	 *
 	 * @return The input folder.
@@ -129,6 +168,16 @@ public class ProcessRequest implements Serializable {
 	 */
 	public String getInput() {
 		return input;
+	}
+
+	/**
+	 * Set the input folder.
+	 *
+	 * @param input The input folder to set.
+	 * @since 17
+	 */
+	public void setInput(String input) {
+		this.input = input;
 	}
 
 	/**
@@ -142,6 +191,16 @@ public class ProcessRequest implements Serializable {
 	}
 
 	/**
+	 * Set the output folder.
+	 *
+	 * @param output The output folder to set.
+	 * @since 17
+	 */
+	public void setOutput(String output) {
+		this.output = output;
+	}
+
+	/**
 	 * Returns the OCR-D processor arguments.
 	 *
 	 * @return The OCR-D processor arguments.
@@ -149,6 +208,16 @@ public class ProcessRequest implements Serializable {
 	 */
 	public List<String> getArguments() {
 		return arguments;
+	}
+
+	/**
+	 * Set the OCR-D processor arguments.
+	 *
+	 * @param arguments The arguments to set.
+	 * @since 17
+	 */
+	public void setArguments(List<String> arguments) {
+		this.arguments = arguments;
 	}
 
 }

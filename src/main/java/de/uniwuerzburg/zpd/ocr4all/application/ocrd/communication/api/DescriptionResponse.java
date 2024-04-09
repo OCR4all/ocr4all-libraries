@@ -25,7 +25,16 @@ public class DescriptionResponse implements Serializable {
 	/**
 	 * The description.
 	 */
-	private final String description;
+	private String description;
+
+	/**
+	 * Default constructor for a description response for the api.
+	 * 
+	 * @since 17
+	 */
+	public DescriptionResponse() {
+		super();
+	}
 
 	/**
 	 * Creates a description response for the api.
@@ -47,6 +56,16 @@ public class DescriptionResponse implements Serializable {
 	 */
 	public String getDescription() {
 		return description;
+	}
+
+	/**
+	 * Set the description.
+	 *
+	 * @param description The description to set.
+	 * @since 17
+	 */
+	public void setDescription(String description) {
+		this.description = description;
 	}
 
 }
