@@ -1,0 +1,703 @@
+{
+  "nav": {
+    "sidebar": {
+      "links": {
+        "main": {
+          "dashboard": "Dashboard",
+          "repository": "Repository",
+          "projects": "Projects",
+          "workflows": "Workflows",
+          "nodeflow": "NodeFlow",
+          "queue": "Queue",
+          "training": "Training"
+        },
+        "admin": {
+          "overview": "Overview",
+          "users": "Users",
+          "groups": "Groups",
+          "providers": "Providers",
+          "ocrdapi": "OCRD API Viewer"
+        },
+        "settings": {}
+      },
+      "cta": {
+        "header": "Info",
+        "content": "This pro mode represents the result of the {0}. The base mode for guided processing and many additional features will be included in an additional release.",
+        "link": "OCR4all-libraries project"
+      }
+    }
+  },
+  "settings": {
+    "username": "Username",
+    "language": "Language",
+    "buttons": {
+      "save": "Save",
+      "close": "Close"
+    }
+  },
+  "pages": {
+    "dashboard": {
+      "stats": {
+        "projects": "Projects",
+        "workflows": "Workflows",
+        "jobs": "Queued Jobs"
+      },
+      "cards": {
+        "documentation": {
+          "title": "Documentation"
+        },
+        "settings": {
+          "title": "Settings"
+        },
+        "tour": {
+          "title": "Start the interactive Tour",
+          "subtitle": "Explore OCR4all"
+        },
+        "nodeflow": {
+          "title": "Build your own Workflows",
+          "subtitle": "NodeFlow editor"
+        }
+      },
+      "components": {
+        "recent-projects": {
+          "header": "Recent Projects",
+          "empty": "No projects found.",
+          "columns": {
+            "project": "Project",
+            "state": "State",
+            "last-updated": "Last Updated"
+          }
+        },
+        "queue": {
+          "header": "Your Job Queue",
+          "empty": "No jobs found.",
+          "columns": {
+            "id": "ID",
+            "state": "State",
+            "queued": "Queued"
+          }
+        },
+        "workflows": {
+          "header": "Your Workflows",
+          "empty": "No workflows found.",
+          "columns": {
+            "name": "Name",
+            "description": "Description",
+            "updated": "Updated"
+          }
+        }
+      },
+      "toasts": {
+        "settings": {
+          "summary": "Info",
+          "detail": "Settings not available yet"
+        },
+        "tour": {
+          "summary": "Info",
+          "detail": "Interactive tour not availble yet"
+        }
+      }
+    },
+    "projects": {
+      "overview": {
+        "toolbar": {
+          "new": "New Project",
+          "import": "Import Project"
+        },
+        "table": {
+          "header": "Project Overview",
+          "empty": "No projects founds",
+          "search": {
+            "placeholder": "Search..."
+          },
+          "columns": {
+            "open": "Open",
+            "project": "Project",
+            "description": "Description",
+            "state": "State",
+            "keywords": "Keywords",
+            "created": "Created",
+            "last-updated": "Last Updated"
+          }
+        }
+      },
+      "new": {
+        "stepper": {
+          "name": "Name",
+          "metadata": "Metadata",
+          "images": "Images"
+        },
+        "components": {
+          "name": {
+            "directive": "Enter a project name",
+            "warning": {
+              "no-name": "A project name is necessary",
+              "name-taken": "A project with this name already exists"
+            },
+            "buttons": {
+              "create": "Create"
+            }
+          },
+          "metadata": {
+            "directive": "Enter additional information",
+            "form": {
+              "name": "Name",
+              "id": "ID",
+              "keywords": "Keywords",
+              "description": "Description"
+            },
+            "buttons": {
+              "skip": "Skip",
+              "save": "Save"
+            }
+          },
+          "images": {
+            "directive": "Import Images",
+            "buttons": {
+              "exchange": "Exchange",
+              "upload": "Upload",
+              "complete": "Complete"
+            }
+          }
+        }
+      },
+      "project": {
+        "results": {},
+        "images": {
+          "no-images": "No images available"
+        },
+        "information": {
+          "form": {
+            "name": "Name",
+            "id": "ID",
+            "keywords": "Keywords",
+            "state": "State",
+            "description": "Description"
+          },
+          "buttons": {
+            "update": "Update",
+            "delete": "Delete Project"
+          },
+          "toasts": {
+            "update": {
+              "success": {
+                "summary": "Success",
+                "detail": "Data updated"
+              }
+            }
+          },
+          "modals": {
+            "delete": {
+              "header": "Delete Project",
+              "content": "Do you really want to delete this project and all associated files?",
+              "buttons": {
+                "cancel": "Cancel",
+                "delete": "Delete"
+              }
+            }
+          }
+        }
+      },
+      "sandbox": {
+        "results": {
+          "toolbar": {
+            "new": "New Result"
+          },
+          "table": {
+            "header": "Result Overview",
+            "empty": "No results yet",
+            "search": {
+              "placeholder": "Search..."
+            },
+            "columns": {
+              "open": "Open",
+              "name": "Name",
+              "description": "Description",
+              "state": "State",
+              "updated": "Updated",
+              "actions": "Actions"
+            }
+          },
+          "modals": {
+            "remove-results": {
+              "header": "Remove Results",
+              "content": "Do you really want to delete these results?",
+              "buttons": {
+                "cancel": {
+                  "tooltip": "Cancel removal",
+                  "text": "Cancel"
+                },
+                "delete": {
+                  "tooltip": "Delete Sandbox",
+                  "text": "Delete"
+                }
+              }
+            }
+          },
+          "toasts": {
+            "remove-results": {
+              "success": {
+                "summary": "Success",
+                "detail": "Sandbox successfully removed"
+              }
+            }
+          }
+        },
+        "images": {
+          "heading": "Select Images",
+          "directive": "Choose which images of the project should get used"
+        },
+        "workflow": {
+          "heading": "Select a workflow",
+          "directive": "Select which workflow should be used to generate results",
+          "importing-images": {
+            "heading": "Images are getting imported",
+            "content": "Please don't leave this page while the import is running!"
+          },
+          "running-workflows": {
+            "heading": "Workflow is running",
+            "content": "You can now leave this page and track the progress in the queue or just wait here for the workflow to finish"
+          },
+          "workflow-finished": "Workflow finished!",
+          "buttons": {
+            "inspect-results": "Inspect Result"
+          }
+        }
+      },
+      "result-viewer": {
+        "overview": {
+          "heading": "Result Viewer",
+          "toasts": {
+            "remove-snapshot": {
+              "success": {
+                "summary": "Success",
+                "detail": "Snapshot removed"
+              }
+            },
+            "schedule-result-view": {
+              "error": {
+                "summary": "Error",
+                "detail": "Couldn't schedule result view"
+              }
+            }
+          },
+          "generation": {
+            "heading": "Preparing Result Viewing"
+          },
+          "results-ready": {
+            "heading": "Results are ready to be viewed in LAREX"
+          }
+        }
+      }
+    },
+    "repository": {
+      "overview": {
+        "toolbar": {
+          "button": {
+            "create": "Create",
+            "delete": "Delete"
+          }
+        },
+        "dataview": {
+          "list": {
+            "header": "Manage collections",
+            "column": {
+              "name": "Name",
+              "description": "Description",
+              "keywords": "Keywords",
+              "actions": "Actions"
+            },
+            "action": {
+              "open": "Open",
+              "edit": "Edit"
+            }
+          }
+        }
+      },
+      "container": {
+        "overview": {
+          "toast": {
+            "upload": {
+              "headless": {
+                "summary": "Uploading your folios."
+              },
+              "success": {
+                "summary": "Success",
+                "detail": "Folios were uploaded."
+              },
+              "error": {
+                "summary": "Error",
+                "detail": "Folios couldn't get deleted."
+              }
+            },
+            "delete-selected": {
+              "success": {
+                "summary": "Success",
+                "detail": "Folios were deleted."
+              }
+            }
+          },
+          "dialog": {
+            "delete-folio": {
+              "header": "Delete folio",
+              "content": "Do you really want to delete this folio?",
+              "button": {
+                "cancel": "Cancel",
+                "delete": "Delete"
+              }
+            }
+          },
+          "sort": {
+            "alphabetically-asc": "Name ↑",
+            "alphabetically-desc": "Name ↓"
+          },
+          "toolbar": {
+            "button": {
+              "file-upload": "Upload",
+              "delete": "Delete"
+            }
+          },
+          "all-folios": "All images",
+          "sort-by": "Sort by",
+          "selected": "selected",
+          "fallback-cards": "Loading images..."
+        },
+        "card": {
+          "actions": {
+            "label": "Actions",
+            "edit": "Edit",
+            "share": "Share",
+            "delete": "Delete"
+          },
+          "dialog": {
+            "delete": {
+              "header": "Delete container",
+              "content": "Do you really want to delete this container?",
+              "button": {
+                "cancel": "Cancel",
+                "delete": "Delete"
+              }
+            },
+            "edit": {
+              "header": "Edit container",
+              "form": {
+                "name": "Label",
+                "description": "Description",
+                "keywords": "Keywords"
+              },
+              "button": {
+                "cancel": "Cancel",
+                "save": "Save"
+              }
+            },
+            "share": {
+              "header": "Share container"
+            }
+          },
+          "toast": {
+            "delete-container": {
+              "success": {
+                "summary": "Success",
+                "detail": "Container was deleted"
+              }
+            },
+            "share-modal": {
+              "info": {
+                "summary": "Info",
+                "detail": "Sharing isn't available yet"
+              }
+            },
+            "update-container": {
+              "success": {
+                "summary": "Success",
+                "detail": "Container was updated"
+              },
+              "error": {
+                "summary": "Error",
+                "detail": "Container couldn't get updated"
+              }
+            }
+          },
+          "button": {
+            "share": "Share"
+          },
+          "container": "Container",
+          "folios": "Folios"
+        }
+      }
+    },
+    "workflows": {
+      "toolbar": {
+        "new": "New Workflow"
+      },
+      "table": {
+        "heading": "Workflow Overview",
+        "empty": "No workflows found",
+        "search": {
+          "placeholder": "Search..."
+        },
+        "columns": {
+          "open": "Open",
+          "name": "Name",
+          "description": "Description",
+          "updated": "Updated",
+          "actions": "Actions"
+        }
+      },
+      "dialog": {
+        "edit": {
+          "header": "Edit Workflow",
+          "form": {
+            "label": {
+              "label": "Label",
+              "label-taken": "A workflow with this name already exists"
+            },
+            "id": {
+              "label": "ID"
+            },
+            "description": {
+              "label": "Description"
+            },
+            "updated": {
+              "label": "Updated"
+            }
+          },
+          "button": {
+            "toggle-delete-dialog": "Delete",
+            "toggle-edit-dialog": "Cancel",
+            "update-workflow": "Save"
+          }
+        },
+        "delete": {
+          "header": "Delete Workflow",
+          "content": "Do you really want to delete this workflow?",
+          "button": {
+            "cancel": "Cancel",
+            "delete": "Delete"
+          }
+        }
+      },
+      "toasts": {
+        "update": {
+          "error": {
+            "summary": "Error",
+            "detail": "Workflow couldn't be updated"
+          },
+          "success": {
+            "summary": "Success",
+            "detail": "Workflow successfully updated"
+          }
+        },
+        "remove": {
+          "error": {
+            "summary": "Error",
+            "detail": "Workflow couldn't be removed"
+          },
+          "success": {
+            "summary": "Success",
+            "detail": "Workflow successfully removed"
+          }
+        }
+      }
+    },
+    "nodeflow": {
+      "toolbar": {
+        "tooltips": {
+          "undo": "Undo",
+          "redo": "Redo",
+          "new-workflow": "New Workflow",
+          "load-workflow": "Load Workflow",
+          "save-workflow": "Save Workflow",
+          "export-workflow": "Export as OCR-D workflow",
+          "select": "Select",
+          "copy": "Copy",
+          "paste": "Paste",
+          "zoom-out": "Zoom Out",
+          "zoom-in": "Zoom In",
+          "rate-workflow": "Rate Workflow",
+          "toggle-palette": "Toggle Palette"
+        }
+      },
+      "sidebar": {
+        "description": "Description",
+        "parameters": "Parameters"
+      },
+      "palette": {
+        "processors": "Processors"
+      },
+      "node": {
+        "settings": "Settings"
+      },
+      "toasts": {
+        "save": {
+          "success": {
+            "summary": "Success",
+            "detail": "Workflow was saved"
+          }
+        },
+        "load": {
+          "success": {
+            "summary": "Success",
+            "detail": "Workflows successfully loaded"
+          },
+          "error": {
+            "summary": "Error",
+            "detail": "Couldn't load workflow"
+          }
+        },
+        "rate-workflow": {
+          "placeholder": {
+            "summary": "Not available yet",
+            "detail": "Workflow rating isn't available yet"
+          }
+        }
+      }
+    },
+    "queue": {
+      "table": {
+        "header": "Job Queue",
+        "empty": "Queue is empty...",
+        "search": {
+          "placeholder": "Search..."
+        },
+        "columns": {
+          "actions": "Actions",
+          "id": "ID",
+          "description": "Description",
+          "state": "State",
+          "progress": "Progress",
+          "created": "Created"
+        },
+        "toasts": {
+          "cancel": {
+            "success": {
+              "summary": "Success",
+              "detail": "Job canceled"
+            }
+          },
+          "expunge": {
+            "success": {
+              "summary": "Success",
+              "detail": "Job queue cleared"
+            }
+          },
+          "remove": {
+            "success": {
+              "summary": "Success",
+              "detail": "Job removed"
+            }
+          }
+        }
+      }
+    },
+    "login": {
+      "directive": "Log in to your account",
+      "input": {
+        "username": "Username",
+        "password": "Password"
+      },
+      "sign-in": "Sign in",
+      "toasts": {
+        "login": {
+          "error": {
+            "summary": "Error",
+            "detail": "Wrong credentials"
+          }
+        }
+      }
+    },
+    "404-page": {
+      "error-code": "404",
+      "error-header": "Page not found",
+      "error-body": {
+        "message": "Sorry, we can't find that page. You'll find lots to explore on the",
+        "link-target": "Dashboard"
+      }
+    }
+  },
+  "admin": {
+    "user-management": {
+      "table": {
+        "toolbar": {
+          "add-user": "Create user",
+          "delete-user": "Delete user"
+        },
+        "header": "User management",
+        "search-placeholder": "Search...",
+        "columns": {
+          "name": "Name",
+          "login": "Login",
+          "mail": "Mail",
+          "groups": "Groups",
+          "state": "State"
+        }
+      },
+      "dialog": {
+        "create": {
+          "header": "Create user",
+          "body": {
+            "form": {
+              "name": "Name",
+              "login": "Login",
+              "mail": "Mail",
+              "state": "Status",
+              "password": "Password"
+            }
+          },
+          "footer": {
+            "button": {
+              "cancel": "Cancel",
+              "save": "Save"
+            }
+          }
+        },
+        "delete": {
+          "single": {
+            "header": "Delete user",
+            "body": {
+              "warning": "Do you really want to delete the following user?"
+            }
+          },
+          "multiple": {
+            "header": "Delete users",
+            "body": {
+              "warning": "Do you really want to delete the following users?"
+            }
+          },
+          "footer": {
+            "button": {
+              "cancel": "Cancel",
+              "save": "Delete"
+            }
+          }
+        },
+        "edit": {
+          "header": "Edit user",
+          "body": {
+            "form": {
+              "name": "Name",
+              "login": "Login",
+              "mail": "Mail",
+              "state": "State",
+              "password": "Password"
+            }
+          },
+          "footer": {
+            "button": {
+              "cancel": "Cancel",
+              "save": "Save"
+            }
+          }
+        }
+      }
+    }
+  },
+  "cookie": {
+    "banner": {
+      "header": "Cookie Notice",
+      "content": "We use cookies to ensure that we give you the best experience on our website. By using this website, you agree to the use of cookies.",
+      "policy": "Find out how we use cookies",
+      "button": "Accept"
+    }
+  }
+}

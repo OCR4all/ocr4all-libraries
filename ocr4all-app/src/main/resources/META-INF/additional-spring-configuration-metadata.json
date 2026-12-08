@@ -1,0 +1,674 @@
+{
+	"properties": [
+		{
+			"name": "ocr4all.application.label",
+			"type": "java.lang.String",
+			"description": "ocr4all application label; the default value is 'ocr4all-app'."
+		},
+		{
+			"name": "ocr4all.application.name",
+			"type": "java.lang.String",
+			"description": "ocr4all application name; the default value is 'ocr4all app'."
+		},
+		{
+			"name": "ocr4all.application.charset",
+			"type": "java.lang.String",
+			"description": "ocr4all application charset: ISO_8859_1, US_ASCII, UTF_16 or UTF_8; the default value is UTF_8."
+		},
+		{
+			"name": "ocr4all.application.date.format",
+			"type": "java.lang.String",
+			"description": "ocr4all application date format. It uses the date and time patterns as specified in the Java class java.text.SimpleDateFormat; the default value is 'yyyy-MM-dd HH:mm:ss'."
+		},
+		{
+			"name": "ocr4all.application.locale.language",
+			"type": "java.lang.String",
+			"description": "ocr4all application language that conforms to the IETF BCP 47 syntax; the default value is 'en'."
+		},
+		{
+			"name": "ocr4all.application.locale.region",
+			"type": "java.lang.String",
+			"description": "ocr4all application region that conforms to the IETF BCP 47 syntax."
+		},
+		{
+			"name": "ocr4all.application.locale.script",
+			"type": "java.lang.String",
+			"description": "ocr4all application script that conforms to the IETF BCP 47 syntax."
+		},
+		{
+			"name": "ocr4all.application.view.languages",
+			"type": "java.util.List<java.lang.String>",
+			"description": "ocr4all application comma-separated list of view languages that conforms to the IETF BCP 47 syntax. Can be overridden by a command line switch. This is optional, the default values are 'en' and 'de'."
+		},
+		{
+			"name": "ocr4all.application.monitor.interval",
+			"type": "java.lang.Long",
+			"description": "ocr4all application file monitor interval. This is the amount of time in milliseconds to wait between checks of the file system. Minimun value is 1000. This is optional, the default value is 15000."
+		},
+		{
+			"name": "ocr4all.application.security.groups.administrator",
+			"type": "java.lang.String",
+			"description": "ocr4all application administrator group. This is optional, the default value is admin."
+		},
+		{
+			"name": "ocr4all.application.thread.pool.size.work",
+			"type": "java.lang.Integer",
+			"description": "ocr4all application thread pool size for work. This is optional, the default value is 12."
+		},
+		{
+			"name": "ocr4all.application.thread.pool.size.task",
+			"type": "java.lang.Integer",
+			"description": "ocr4all application thread pool size for task. This is optional, the default value is 6."
+		},
+		{
+			"name": "ocr4all.application.thread.pool.size.workflow",
+			"type": "java.lang.Integer",
+			"description": "ocr4all application thread pool size for workflow. This is optional, the default value is 12."
+		},
+		{
+			"name": "ocr4all.application.thread.pool.size.training",
+			"type": "java.lang.Integer",
+			"description": "ocr4all application thread pool size for training. This is optional, the default value is 6."
+		},
+		{
+			"name": "ocr4all.application.spi.quarantine.max-attempts",
+			"type": "java.lang.Integer",
+			"description": "ocr4all application spi quarantine maximal attempts. This means, the number of attempts before giving up, including the first call. This is a positive integer with default value 12."
+		},
+		{
+			"name": "ocr4all.application.spi.quarantine.delay-between-attempts",
+			"type": "java.lang.Long",
+			"description": "ocr4all application spi quarantine delay between attempts. This means, the delay time in milliseconds between the attempt. This is a non negative integer with default value 5000 ms."
+		},
+		{
+			"name": "ocr4all.application.spi.msa.id",
+			"type": "java.lang.String",
+			"description": "ocr4all application spi microservice architectures (MSA) id. Belongs to a list."
+		},
+		{
+			"name": "ocr4all.application.spi.msa.url",
+			"type": "java.lang.String",
+			"description": "ocr4all application spi microservice architectures (MSA) url. Belongs to a list."
+		},
+		{
+			"name": "ocr4all.application.spi.msa.websocket.end-point",
+			"type": "java.lang.String",
+			"description": "ocr4all application spi microservice architectures (MSA) websocket end point. Belongs to a list."
+		},
+		{
+			"name": "ocr4all.application.spi.msa.websocket.topic",
+			"type": "java.lang.String",
+			"description": "ocr4all application spi microservice architectures (MSA) websocket topic. Belongs to a list."
+		},
+		{
+			"name": "ocr4all.application.spi.msa.websocket.resilience.max-attempts",
+			"type": "java.lang.Integer",
+			"description": "ocr4all application spi microservice architectures (MSA) websocket resilience maximal attempts. This means, the number of attempts before giving up, including the first call. This is a positive integer with default value 3. Belongs to a list."
+		},
+		{
+			"name": "ocr4all.application.spi.msa.websocket.resilience.delay-between-attempts",
+			"type": "java.lang.Long",
+			"description": "ocr4all application spi microservice architectures (MSA) websocket resilience delay between attempts. This means, the delay time in milliseconds between the attempt. This is a non negative integer with default value 1000 ms. Belongs to a list."
+		},
+		{
+			"name": "ocr4all.application.spi.msa.websocket.resilience.wait-duration",
+			"type": "java.lang.Long",
+			"description": "ocr4all application spi microservice architectures (MSA) websocket resilience wait duration. This means, the wait time in milliseconds before the next retry attempt. This is a positive integer with default value 15000 ms. Belongs to a list."
+		},
+		{
+			"name": "ocr4all.application.security.groups.coordinator",
+			"type": "java.lang.String",
+			"description": "ocr4all application coordinator group. This is optional, the default value is coord."
+		},
+		{
+			"name": "ocr4all.application.security.administrator.create",
+			"type": "java.lang.Boolean",
+			"description": "ocr4all application administrator create flag. True if the administrator user should be created, if it is non available. This is optional, the default value is false."
+		},
+		{
+			"name": "ocr4all.application.security.administrator.login",
+			"type": "java.lang.String",
+			"description": "ocr4all application administrator login. This is optional, the default value is admin."
+		},
+		{
+			"name": "ocr4all.application.security.administrator.password",
+			"type": "java.lang.String",
+			"description": "ocr4all application administrator password. This is optional, the default value is ocr4all."
+		},
+		{
+			"name": "ocr4all.system.unix.command.docker",
+			"type": "java.lang.String",
+			"description": "ocr4all unix system command docker; the default value is '/usr/bin/docker'."
+		},
+		{
+			"name": "ocr4all.system.unix.command.convert",
+			"type": "java.lang.String",
+			"description": "ocr4all unix system command convert; the default value is '/usr/bin/convert'."
+		},
+		{
+			"name": "ocr4all.system.unix.command.identify",
+			"type": "java.lang.String",
+			"description": "ocr4all unix system command identify; the default value is '/usr/bin/identify'."
+		},
+		{
+			"name": "ocr4all.system.mac.command.docker",
+			"type": "java.lang.String",
+			"description": "ocr4all mac system command docker; the default value is '/usr/local/bin/docker'."
+		},
+		{
+			"name": "ocr4all.system.mac.command.convert",
+			"type": "java.lang.String",
+			"description": "ocr4all mac system command convert; the default value is '/opt/local/bin/convert'."
+		},
+		{
+			"name": "ocr4all.system.mac.command.identify",
+			"type": "java.lang.String",
+			"description": "ocr4all mac system command identify; the default value is '/opt/local/bin/identify'."
+		},
+		{
+			"name": "ocr4all.system.windows.command.docker",
+			"type": "java.lang.String",
+			"description": "ocr4all windows system command docker; the default value is 'C:/Program Files/Docker/docker.exe'."
+		},
+		{
+			"name": "ocr4all.system.windows.command.convert",
+			"type": "java.lang.String",
+			"description": "ocr4all windows system command convert; the default value is 'C:/Program Files/ImageMagick-7.0.11/convert.exe'."
+		},
+		{
+			"name": "ocr4all.system.windows.command.identify",
+			"type": "java.lang.String",
+			"description": "ocr4all windows system command identify; the default value is 'C:/Program Files/ImageMagick-7.0.11/identify.exe'."
+		},
+		{
+			"name": "ocr4all.image.derivatives.best.quality",
+			"type": "java.lang.Integer",
+			"description": "ocr4all image derivatives best quality; the default value is 50."
+		},
+		{
+			"name": "ocr4all.image.derivatives.best.max-size",
+			"type": "java.lang.String",
+			"description": "ocr4all image derivatives best maximal size; the default value is '1536x1536'."
+		},
+		{
+			"name": "ocr4all.image.derivatives.detail.quality",
+			"type": "java.lang.Integer",
+			"description": "ocr4all image derivatives detail quality; the default value is 50."
+		},
+		{
+			"name": "ocr4all.image.derivatives.detail.max-size",
+			"type": "java.lang.String",
+			"description": "ocr4all image derivatives detail maximal size; the default value is '768x768'."
+		},
+		{
+			"name": "ocr4all.image.derivatives.thumbnail.quality",
+			"type": "java.lang.Integer",
+			"description": "ocr4all image derivatives thumbnail quality; the default value is 50."
+		},
+		{
+			"name": "ocr4all.image.derivatives.thumbnail.max-size",
+			"type": "java.lang.String",
+			"description": "ocr4all image derivatives thumbnail maximal size; the default value is '128x128'."
+		},
+		{
+			"name": "ocr4all.exchange.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all exchange directory."
+		},
+		{
+			"name": "ocr4all.exchange.partition.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all exchange partition configuration folder; the default value is '.partition'."
+		},
+		{
+			"name": "ocr4all.exchange.partition.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all main exchange partition configuration file; the default value is 'partition'."
+		},
+		{
+			"name": "ocr4all.exchange.partition.data.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all exchange partition data file; the default value is 'data'."
+		},
+		{
+			"name": "ocr4all.repository.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all repository directory."
+		},
+		{
+			"name": "ocr4all.repository.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all repository configuration folder; the default value is '.repository'."
+		},
+		{
+			"name": "ocr4all.repository.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all repository main configuration file; the default value is 'repository'."
+		},
+		{
+			"name": "ocr4all.repository.container.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all repository container configuration folder; the default value is '.container'."
+		},
+		{
+			"name": "ocr4all.repository.container.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all main repository container configuration file; the default value is 'container'."
+		},
+		{
+			"name": "ocr4all.repository.container.configuration.files.folio",
+			"type": "java.lang.String",
+			"description": "ocr4all folio repository container configuration file; the default value is 'folio'."
+		},
+		{
+			"name": "ocr4all.repository.container.folios.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all repository folios folder; the default value is 'folios'."
+		},
+		{
+			"name": "ocr4all.repository.container.normalized.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all repository normalized folder; the default value is 'normalized'."
+		},
+		{
+			"name": "ocr4all.repository.container.normalized.format",
+			"type": "java.lang.String",
+			"description": "ocr4all repository normalized format. The format must be suitable for use on web pages (jpg, png), since required by LAREX; the default value is 'png'."
+		},
+		{
+			"name": "ocr4all.repository.container.derivatives.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all repository derivatives folder; the default value is 'derivatives'."
+		},
+		{
+			"name": "ocr4all.repository.container.derivatives.format",
+			"type": "java.lang.String",
+			"description": "ocr4all repository derivatives format. The format must be suitable for use on web pages (jpg, png); the default value is 'jpg'."
+		},
+		{
+			"name": "ocr4all.repository.container.derivatives.quality.thumbnail.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all repository derivatives quality thumbnail folder; the default value is 'thumbnail'."
+		},
+		{
+			"name": "ocr4all.repository.container.derivatives.quality.detail.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all repository derivatives quality detail folder; the default value is 'detail'."
+		},
+		{
+			"name": "ocr4all.repository.container.derivatives.quality.best.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all repository derivatives quality best folder; the default value is 'best'."
+		},		
+		{
+			"name": "ocr4all.data.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all data directory."
+		},
+		{
+			"name": "ocr4all.data.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all data configuration folder; the default value is '.data'."
+		},
+		{
+			"name": "ocr4all.data.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all data main configuration file; the default value is 'data'."
+		},
+		{
+			"name": "ocr4all.data.collection.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all data collection configuration folder; the default value is '.collection'."
+		},
+		{
+			"name": "ocr4all.data.collection.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all main data collection configuration file; the default value is 'collection'."
+		},
+		{
+			"name": "ocr4all.data.collection.configuration.files.sets",
+			"type": "java.lang.String",
+			"description": "ocr4all sets data collection configuration file; the default value is 'sets'."
+		},
+		{
+			"name": "ocr4all.assemble.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all assemble directory."
+		},
+		{
+			"name": "ocr4all.assemble.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all assemble configuration folder; the default value is '.assemble'."
+		},
+		{
+			"name": "ocr4all.assemble.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all assemble main configuration file; the default value is 'assemble'."
+		},
+		{
+			"name": "ocr4all.assemble.model.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all assemble model configuration folder; the default value is '.model'."
+		},
+		{
+			"name": "ocr4all.assemble.model.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all main assemble model configuration file; the default value is 'model'."
+		},
+		{
+			"name": "ocr4all.assemble.model.configuration.files.engine",
+			"type": "java.lang.String",
+			"description": "ocr4all engine assemble model configuration file; the default value is 'engine'."
+		},
+		{
+			"name": "ocr4all.workspace.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace directory."
+		},
+		{
+			"name": "ocr4all.workspace.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace configuration folder; the default value is '.ocr4all'."
+		},
+		{
+			"name": "ocr4all.workspace.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all main workspace configuration file; the default value is 'ocr4all'."
+		},
+		{
+			"name": "ocr4all.workspace.configuration.files.user",
+			"type": "java.lang.String",
+			"description": "ocr4all user workspace configuration file; the default value is 'user'. Required in server profile."
+		},
+		{
+			"name": "ocr4all.workspace.configuration.files.group",
+			"type": "java.lang.String",
+			"description": "ocr4all group workspace configuration file; the default value is 'group'. Required in server profile."
+		},
+		{
+			"name": "ocr4all.workspace.configuration.files.password",
+			"type": "java.lang.String",
+			"description": "ocr4all password workspace configuration file; the default value is 'password'. Required in server profile."
+		},
+		{
+			"name": "ocr4all.workspace.configuration.files.provider",
+			"type": "java.lang.String",
+			"description": "ocr4all service provider workspace configuration file; the default value is 'service-provider'."
+		},
+		{
+			"name": "ocr4all.workspace.models.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace models folder; the default value is 'models'."
+		},
+		{
+			"name": "ocr4all.workspace.models.model.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace model configuration folder; the default value is '.model'."
+		},
+		{
+			"name": "ocr4all.workspace.models.model.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all main workspace model configuration file; the default value is 'model'."
+		},
+		{
+			"name": "ocr4all.workspace.models.model.configuration.files.assembly",
+			"type": "java.lang.String",
+			"description": "ocr4all assembly workspace model configuration file; the default value is 'assembly'."
+		},
+		{
+			"name": "ocr4all.workspace.models.model.file",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace model file; the default value is 'model'."
+		},
+		{
+			"name": "ocr4all.workspace.workflows.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace workflows folder; the default value is 'workflows'."
+		},
+		{
+			"name": "ocr4all.workspace.workflows.file.extension",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace workflows file extension; the default value is '.wf'."
+		},		
+		{
+			"name": "ocr4all.workspace.projects.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace projects folder; the default value is 'projects'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project configuration folder; the default value is '.project'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all main workspace project configuration file; the default value is 'project'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.configuration.files.folio",
+			"type": "java.lang.String",
+			"description": "ocr4all folio project configuration file; the default value is 'folio'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.configuration.files.history",
+			"type": "java.lang.String",
+			"description": "ocr4all history project configuration file; the default value is 'history'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.images.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project images folder; the default value is 'images'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.images.folios.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project images folios folder; the default value is 'folios'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.images.normalized.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project images normalized folder; the default value is 'normalized'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.images.derivatives.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project images derivatives folder; the default value is 'derivatives'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.images.derivatives.format",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project images derivatives format. The format must be suitable for use on web pages (jpg, png); the default value is 'jpg'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.images.derivatives.quality.thumbnail.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project images derivatives quality thumbnail folder; the default value is 'thumbnail'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.images.derivatives.quality.detail.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project images derivatives quality detail folder; the default value is 'detail'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.images.derivatives.quality.best.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project images derivatives quality best folder; the default value is 'best'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.models.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project models folder; the default value is 'models'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.models.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project models configuration folder; the default value is '.models'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.models.configuration.files.security",
+			"type": "java.lang.String",
+			"description": "ocr4all main workspace project models configuration file; the default value is 'security'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.models.model.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project model configuration folder; the default value is '.model'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.models.model.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all main workspace project model configuration file; the default value is 'model'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.models.model.configuration.files.assembly",
+			"type": "java.lang.String",
+			"description": "ocr4all assembly workspace project model configuration file; the default value is 'assembly'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.models.model.file",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project model file; the default value is 'model'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project sandboxes folder; the default value is 'sandboxes'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project sandbox configuration folder; the default value is '.sandbox'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all main workspace project sandbox configuration main file; the default value is 'sandbox'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.configuration.files.history",
+			"type": "java.lang.String",
+			"description": "ocr4all history workspace project sandbox configuration history file; the default value is 'history'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.mets.file",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project sandbox mets file; the default value is 'mets.xml'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.mets.group",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project sandbox mets group; the default value is 'ocr4all'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.snapshots.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project sandbox snapshots folder; the default value is 'snapshots'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.snapshots.snapshot.configuration.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project sandbox snapshot configuration folder; the default value is '.snapshot'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.snapshots.snapshot.configuration.files.main",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project sandbox snapshot configuration main file; the default value is 'snapshot'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.snapshots.snapshot.configuration.files.process",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project sandbox snapshot configuration process file; the default value is 'process'."
+		},	
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.snapshots.snapshot.sandbox.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project sandbox snapshot sandbox folder; the default value is 'sandbox'."
+		},
+		{
+			"name": "ocr4all.workspace.projects.project.sandboxes.sandbox.snapshots.snapshot.derived.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all workspace project sandbox snapshot derived folder; the default value is 'derived'."
+		},
+		{
+			"name": "ocr4all.opt.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all opt directory."
+		},
+		{
+			"name": "ocr4all.temporary.folder",
+			"type": "java.lang.String",
+			"description": "ocr4all temporary directory."
+		},
+		{
+			"name": "ocr4all.temporary.prefix",
+			"type": "java.lang.String",
+			"description": "ocr4all prefix for temporary files/directories names; the default value is 'ocr4all-'."
+		},
+		{
+			"name": "ocr4all.api.security.origin-patterns",
+			"type": "java.util.List<java.lang.String>",
+			"description": "ocr4all api security allowed origins patterns. The default pattern is 'null'."
+		},
+		{
+			"name": "ocr4all.api.security.jwt.issuer",
+			"type": "java.lang.String",
+			"description": "ocr4all api security JWT access token issuer. The default issuer is 'ocr4all.org'."
+		},
+		{
+			"name": "ocr4all.api.security.jwt.validity",
+			"type": "java.lang.Long",
+			"description": "ocr4all api security JWT access token validity time in milliseconds. The default value is one week (7 × 24 × 60 × 60 × 1000 = 604800000)."
+		},
+		{
+			"name": "ocr4all.api.documentation.source",
+			"type": "java.lang.String",
+			"description": "ocr4all api documentation source, this means, the base package name. The default value is 'de.uniwuerzburg.zpd.ocr4all.application.api'."
+		},
+		{
+			"name": "ocr4all.api.documentation.title",
+			"type": "java.lang.String",
+			"description": "ocr4all api documentation title. The default value is 'OCR4all RESTful web API'."
+		},
+		{
+			"name": "ocr4all.api.documentation.description",
+			"type": "java.lang.String",
+			"description": "ocr4all api documentation description. The default value is 'This is the official RESTful web API for OCR4all, a software for digitization of primarily very early printed documents'."
+		},
+		{
+			"name": "ocr4all.api.documentation.version",
+			"type": "java.lang.String",
+			"description": "ocr4all api documentation version. The default value is '1.0'."
+		},
+		{
+			"name": "ocr4all.api.documentation.contact.name",
+			"type": "java.lang.String",
+			"description": "ocr4all api documentation contact name. The default value is 'ocr4all'."
+		},
+		{
+			"name": "ocr4all.api.documentation.contact.email",
+			"type": "java.lang.String",
+			"description": "ocr4all api documentation contact email. The default value is 'ocr4all@uni-wuerzburg.de'."
+		},
+		{
+			"name": "ocr4all.api.documentation.license",
+			"type": "java.lang.String",
+			"description": "ocr4all api documentation license. The default value is 'MIT License'."
+		},
+		{
+			"name": "ocr4all.api.documentation.url.tos",
+			"type": "java.lang.String",
+			"description": "ocr4all api documentation terms of service url. The default value is 'https://www.uni-wuerzburg.de/en/sonstiges/imprint-privacy-policy'."
+		},
+		{
+			"name": "ocr4all.api.documentation.url.contact",
+			"type": "java.lang.String",
+			"description": "ocr4all api documentation contact url. The default value is 'http://www.ocr4all.org'."
+		},
+		{
+			"name": "ocr4all.api.documentation.url.license",
+			"type": "java.lang.String",
+			"description": "ocr4all api documentation license url. The default value is 'https://opensource.org/licenses/MIT'."
+		}
+	]
+}
